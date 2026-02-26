@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0441\u0438\u0441\u0442\u0435\u043C\u0430 \u043F\u0440\u043E\u0433\u0440\\pract12\\printer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D057F2A9-9EAB-4769-8575-CAE2AD5AD1DD}|printer\\printer.vcxproj|D:\\\u0441\u0438\u0441\u0442\u0435\u043C\u0430 \u043F\u0440\u043E\u0433\u0440\\pract12\\printer\\printer\\printer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D057F2A9-9EAB-4769-8575-CAE2AD5AD1DD}|printer\\printer.vcxproj|solutionrelative:printer\\printer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "printer.cpp",
+              "DocumentMoniker": "D:\\\u0441\u0438\u0441\u0442\u0435\u043C\u0430 \u043F\u0440\u043E\u0433\u0440\\pract12\\printer\\printer\\printer.cpp",
+              "RelativeDocumentMoniker": "printer\\printer.cpp",
+              "ToolTip": "D:\\\u0441\u0438\u0441\u0442\u0435\u043C\u0430 \u043F\u0440\u043E\u0433\u0440\\pract12\\printer\\printer\\printer.cpp",
+              "RelativeToolTip": "printer\\printer.cpp",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAtwH8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-16T13:54:53.217Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
